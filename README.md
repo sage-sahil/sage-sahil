@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋 I'm Sahil Kumar
 
-<!--
-**sage-sahil/sage-sahil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student at NIST University
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, AI/ML, and Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently improving my skills in Data Structures & Algorithms and Software Development
+
+🐍 Working with C, C++, Java, and Python
+
+🚀 Building projects and improving problem-solving skills step by step
+
+---
+
+## 🛠 Tech Stack
+
+* C
+* C++
+* Java
+* Python
+* Git & GitHub
+* DBMS
+* Operating Systems
+
+---
+
+## 📈 Current Focus
+
+* Data Structures & Algorithms
+* Problem Solving
+* Software Development
+* Building Real-World Projects
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn: https://linkedin.com/in/sahil-kumar-856018392
+* Email: [ksahilumar77@gmail.com](mailto:ksahilumar77@gmail.com)
